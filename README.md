@@ -64,11 +64,9 @@ cargo test --lib
 - **LibreDWG**（`dwg2dxf.exe` / `libredwg-0.dll` / `libiconv-2.dll`）：GPL-3.0-or-later，仅通过独立子进程调用，主程序未链接任何 GPL 代码
 - **Tesseract 语言包**（`tessdata/*.traineddata`）：Apache-2.0
 
-## 相关仓库与历史版本
+## 历史版本
 
 - 旧 C++ 原生版（Dear ImGui + DX11 · v2.3.6）已完整保留在本仓库的备份标签：[`v2.3.6-cpp-archive`](../../tree/v2.3.6-cpp-archive)（可随时回滚）
-- 独立 Tauri 2 镜像仓库：[spacesift-tauri](https://github.com/Twofruitsgrape/spacesift-tauri)
-- 早期版本：[spacesift](https://github.com/Twofruitsgrape/spacesift)
 
 ## License
 
