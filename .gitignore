@@ -1,47 +1,27 @@
-# 编译产物
-build/
+# Dependencies & build output
+node_modules/
 dist/
-*.o
-*.exe
+src-tauri/target/
+src-tauri/gen/
 
-# 第三方压缩包（已解压，源码在 third_party/sqlite/sqlite-amalgamation-*/）
-third_party/sqlite.zip
+# Portable runtime data (NEVER commit local indexes or WebView2 cache)
+data/
+**/data/
+*.db
+*.db-wal
+*.db-shm
+webview/
+settings.json
 
-# ImGui 的文档/示例/杂项，编译用不到，省 3.7 MB
-third_party/imgui/docs/
-third_party/imgui/examples/
-third_party/imgui/misc/
+# Large optional external runtime binaries (distributed via GitHub Releases)
+src-tauri/runtimes/*.dll
+src-tauri/runtimes/*.exe
+src-tauri/runtimes/tessdata/
 
-# 本地调试与截图（docs/ 里的 README 用图例外）
-*.png
-!docs/*.png
+# OS / Editor
+.DS_Store
+Thumbs.db
 *.log
-TASK_*.md
-verify.py
-shot.py
-check_paths.py
-run_test.py
-try_scan.py
-pdfium.tgz
-
-# LibreDWG 只在做 DWG 插件时本地解压用，不进仓库
-third_party/libredwg/
-
-# openswx/pugixml/zlibshim：评估过但未接入（需要 libopenparasolid 全套，代价过高）
-third_party/openswx/
-third_party/pugixml/
-third_party/zlibshim/
-
-# 语言包体积大，按需自行放到 build/tessdata（或随 dist 发布）
-build/tessdata/
-dist/tessdata/
-
-# 打包产物
-build/pkg/
-packaging/licenses/GPL-3.0.txt
-
-# Python 缓存
-__pycache__/
-
-# 本地工作区数据（记忆、缓存），不进仓库
-.workbuddy/
+*.tmp
+.vscode/
+.idea/

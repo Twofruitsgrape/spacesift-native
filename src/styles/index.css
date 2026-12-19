@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI Variable", "Segoe UI", "Microsoft YaHei UI", "PingFang SC", system-ui, -apple-system, sans-serif;
+  --font-mono: "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+}
+
+/* Windows 11 Fluent 2 Light Mica (Default - Style A) */
+:root,
+[data-theme="light"] {
+  --bg-window: #eef2f7;
+  --bg-mica: #f3f6fa;
+  --bg-surface: #ffffff;
+  --bg-surface-subtle: #f8fafc;
+  --bg-hover: #eff4fb;
+  --bg-active-pill: #e0edff;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent-primary: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-cyan: #06b6d4;
+  --accent-text: #1d4ed8;
+  --highlight-bg: #cffafe;
+  --highlight-text: #0e7490;
+  --highlight-border: rgba(6, 182, 212, 0.35);
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 14px rgba(15, 23, 42, 0.03);
+  --shadow-elevated: 0 12px 36px rgba(15, 23, 42, 0.12), 0 2px 8px rgba(15, 23, 42, 0.06);
+  --danger-bg: #fef2f2;
+  --danger-text: #dc2626;
+  --success-bg: #ecfdf5;
+  --success-text: #059669;
+  --warn-bg: #fffbeb;
+  --warn-text: #d97706;
+  --scroll-thumb: #cbd5e1;
+  --scroll-hover: #94a3b8;
+  --treemap-text: #0f172a;
+  --treemap-subtext: #334155;
+}
+
+/* Fluent 2 Dark Slate / Obsidian (Matches Brand Icon) */
+[data-theme="dark"] {
+  --bg-window: #0b1120;
+  --bg-mica: #0f172a;
+  --bg-surface: #141d31;
+  --bg-surface-subtle: #19243c;
+  --bg-hover: #1e2c47;
+  --bg-active-pill: rgba(37, 99, 235, 0.22);
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.28);
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --accent-primary: #3b82f6;
+  --accent-hover: #2563eb;
+  --accent-cyan: #22d3ee;
+  --accent-text: #60a5fa;
+  --highlight-bg: rgba(34, 211, 238, 0.22);
+  --highlight-text: #67e8f9;
+  --highlight-border: rgba(34, 211, 238, 0.45);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35), 0 6px 18px rgba(0, 0, 0, 0.25);
+  --shadow-elevated: 0 18px 48px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(148, 163, 184, 0.14);
+  --danger-bg: rgba(239, 68, 68, 0.15);
+  --danger-text: #f87171;
+  --success-bg: rgba(16, 185, 129, 0.15);
+  --success-text: #34d399;
+  --warn-bg: rgba(245, 158, 11, 0.15);
+  --warn-text: #fbbf24;
+  --scroll-thumb: #334155;
+  --scroll-hover: #475569;
+  --treemap-text: #f1f5f9;
+  --treemap-subtext: #cbd5e1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font-sans);
+  background: var(--bg-window);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+.selectable {
+  user-select: text;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-hover);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+mark.kw-hit {
+  background: var(--highlight-bg);
+  color: var(--highlight-text);
+  border: 1px solid var(--highlight-border);
+  border-radius: 4px;
+  padding: 0 3px;
+  font-weight: 600;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.fluent-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+/* SpaceSniffer-style live scanning animations */
+@keyframes scanBorderPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 1.5px var(--accent-cyan), 0 0 10px rgba(6, 182, 212, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 0 2px var(--accent-primary), 0 0 18px rgba(37, 99, 235, 0.42);
+  }
+}
+
+@keyframes scanShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.treemap-tile-morph {
+  transition:
+    left 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    top 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    width 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    height 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.treemap-scanning-active {
+  animation: scanBorderPulse 1.1s ease-in-out infinite;
+}
+
+.treemap-scanning-sheen {
+  background-image: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(34, 211, 238, 0.16) 50%,
+    transparent 80%
+  );
+  background-size: 200% 100%;
+  animation: scanShimmer 1.6s linear infinite;
+}

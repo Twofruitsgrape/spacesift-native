@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 22 1018 224" width="1018" height="224" role="img" aria-label="spacesift logo">
+  <defs>
+    <linearGradient id="navyTopGrad" gradientUnits="userSpaceOnUse" x1="20" y1="34" x2="152" y2="70">
+      <stop offset="0" stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="navySideGrad" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="152" y2="0">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="0.5" stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="blueTopGrad" gradientUnits="userSpaceOnUse" x1="20" y1="76" x2="152" y2="112">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="blueSideGrad" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="152" y2="0">
+      <stop offset="0" stop-color="#1D4ED8"/>
+      <stop offset="0.5" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1E40AF"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" gradientUnits="userSpaceOnUse" x1="90" y1="50" x2="166" y2="126">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="0.55" stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="handleGrad" gradientUnits="userSpaceOnUse" x1="150" y1="110" x2="202" y2="162">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+<!-- SpaceSift Pure-Vector Icon -->
+  <g transform="translate(48,30) scale(1.08)">
+
+  <!-- Subtle grounded soft shadow -->
+  <ellipse cx="86" cy="182" rx="58" ry="9" fill="#0F172A" fill-opacity="0.08"/>
+
+  <!-- White separator plates + 3 Stacked Cylindrical Disk Plates -->
+  <!-- Disk 3 (Bottom) - Deep Navy -->
+  <g><path d="M 20 136 L 20 156 A 66 18 0 0 0 152 156 L 152 136 Z" fill="url(#navySideGrad)"/><ellipse cx="86" cy="136" rx="66" ry="18" fill="url(#navyTopGrad)"/></g>
+  <!-- Disk 2 (Middle) - Bright Electric Blue (crisp white gap below) -->
+  <path d="M 16 115 A 70 21 0 0 0 156 115 L 156 122 A 70 21 0 0 1 16 122 Z" fill="#FFFFFF"/>
+  <g><path d="M 20 94 L 20 114 A 66 18 0 0 0 152 114 L 152 94 Z" fill="url(#blueSideGrad)"/><ellipse cx="86" cy="94" rx="66" ry="18" fill="url(#blueTopGrad)"/></g>
+  <!-- Disk 1 (Top) - Deep Navy (crisp white gap below) -->
+  <path d="M 16 73 A 70 21 0 0 0 156 73 L 156 80 A 70 21 0 0 1 16 80 Z" fill="#FFFFFF"/>
+  <g><path d="M 20 52 L 20 72 A 66 18 0 0 0 152 72 L 152 52 Z" fill="url(#navySideGrad)"/><ellipse cx="86" cy="52" rx="66" ry="18" fill="url(#navyTopGrad)"/></g>
+
+  <!-- Minimal platter track & center spindle detail on top navy disk -->
+  <ellipse cx="86" cy="52" rx="34" ry="9.5" fill="none" stroke="#475569" stroke-width="1.6" stroke-opacity="0.65"/>
+  <ellipse cx="86" cy="52" rx="11" ry="3.4" fill="#2563EB"/>
+
+  <!-- Translucent Cyan Scanning Beam fanning downward across lower disks -->
+  <!-- Layered translucent trapezoids render identically across EVERY browser/PDF/Qt SVG engine -->
+  <polygon points="99,112 157,112 169,154 83,154" fill="#06B6D4" fill-opacity="0.26"/>
+  <polygon points="83,154 169,154 176,184 74,184" fill="#22D3EE" fill-opacity="0.14"/>
+  <!-- Crisp cyan scanlines across the middle & lower disks -->
+  <line x1="82" y1="138" x2="167" y2="138" stroke="#06B6D4" stroke-width="2.4" stroke-linecap="round" stroke-opacity="0.82"/>
+  <line x1="78" y1="164" x2="173" y2="164" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.58"/>
+
+  <!-- Magnifying Glass Handle (crisp white collar + gradient capsule body) -->
+  <path d="M 148.22 123.78 L 188.22 163.78 A 11.00 11.00 0 0 0 203.78 148.22 L 163.78 108.22 A 11.00 11.00 0 0 0 148.22 123.78 Z" fill="#FFFFFF"/>
+  <path d="M 151.23 120.77 L 191.23 160.77 A 6.75 6.75 0 0 0 200.77 151.23 L 160.77 111.23 A 6.75 6.75 0 0 0 151.23 120.77 Z" fill="url(#handleGrad)"/>
+
+  <!-- Subtle translucent cyan lens glass fill -->
+  <circle cx="128" cy="88" r="29.0" fill="#06B6D4" fill-opacity="0.14"/>
+  <path d="M 109 78 A 22 22 0 0 1 124 66"
+        fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-opacity="0.88"/>
+
+  <!-- Magnifying Glass Ring (crisp white separation halo + bold gradient donut) -->
+  <path d="M 128 42.5 A 45.5 45.5 0 1 0 128 133.5 A 45.5 45.5 0 1 0 128 42.5 Z M 128 63.0 A 25.0 25.0 0 1 1 128 113.0 A 25.0 25.0 0 1 1 128 63.0 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+  <path d="M 128 48.0 A 40.0 40.0 0 1 0 128 128.0 A 40.0 40.0 0 1 0 128 48.0 Z M 128 59.0 A 29.0 29.0 0 1 1 128 117.0 A 29.0 29.0 0 1 1 128 59.0 Z" fill="url(#ringGrad)" fill-rule="evenodd"/>
+</g>
+
+  <!-- Pure-Vector Geometric Wordmark "spacesift" -->
+  <g transform="translate(312,6)"><path d="M 46.5 118 C 43 110.5, 36 109.5, 28.5 109.5 C 18.5 109.5, 11.5 114.5, 11.5 122 C 11.5 130.5, 19.5 134, 29.5 136 C 41.5 138.5, 49 144, 49 155.5 C 49 168.5, 39.5 178.5, 27 178.5 C 17 178.5, 9.5 174, 6.5 166" fill="none" stroke="#0F172A" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(386,6)"><rect x="0" y="102" width="15.0" height="118" rx="2.5" fill="#0F172A"/><circle cx="41.5" cy="144.0" r="34.5" fill="none" stroke="#0F172A" stroke-width="15.0"/></g>
+  <g transform="translate(488,6)"><path d="M 49.65 102.70 A 42.00 42.00 0 1 1 8.68 118.43 L 20.58 127.56 A 27.00 27.00 0 1 0 46.92 117.45 Z" fill="#0F172A"/><rect x="69.00" y="102" width="15.0" height="84" rx="2.5" fill="#0F172A"/><path d="M 11.02 114.91 A 42.50 42.50 0 0 1 45.56 101.65 L 44.13 118.59 A 25.50 25.50 0 0 0 23.41 126.54 Z" fill="#2563EB" transform="translate(-1.25,-3.27)"/><circle cx="42.00" cy="144.00" r="4.0" fill="#2563EB" opacity="0.0"/></g>
+  <g transform="translate(590,6)"><path d="M 65.43 121.82 A 34.5 34.5 0 1 0 65.43 166.18" fill="none" stroke="#0F172A" stroke-width="15.0" stroke-linecap="butt"/></g>
+  <g transform="translate(674,6)"><path d="M 76.50 144.00 A 34.5 34.5 0 1 0 69.19 165.24" fill="none" stroke="#0F172A" stroke-width="15.0" stroke-linecap="butt"/><rect x="7.50" y="137.25" width="76.50" height="13.5" fill="#0F172A"/></g>
+  <g transform="translate(802,6)"><path d="M 46.5 118 C 43 110.5, 36 109.5, 28.5 109.5 C 18.5 109.5, 11.5 114.5, 11.5 122 C 11.5 130.5, 19.5 134, 29.5 136 C 41.5 138.5, 49 144, 49 155.5 C 49 168.5, 39.5 178.5, 27 178.5 C 17 178.5, 9.5 174, 6.5 166" fill="none" stroke="#0F172A" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(874,6)"><circle cx="11.0" cy="82.0" r="9.6" fill="#06B6D4"/><circle cx="11.0" cy="113.0" r="8.1" fill="#2563EB"/><circle cx="11.0" cy="138.0" r="6.7" fill="#0F172A"/><circle cx="11.0" cy="159.5" r="5.4" fill="#0F172A"/><circle cx="11.0" cy="178.0" r="4.1" fill="#0F172A"/></g>
+  <g transform="translate(908,6)"><path d="M 22 186 L 22 93 C 22 77, 31 71, 45 71" fill="none" stroke="#0F172A" stroke-width="15.0" stroke-linecap="butt"/><rect x="2" y="102" width="42" height="14.5" rx="2" fill="#0F172A"/></g>
+  <g transform="translate(963,6)"><path d="M 22 76 L 22 162 C 22 174, 29 179, 44 179" fill="none" stroke="#0F172A" stroke-width="15.0" stroke-linecap="butt"/><rect x="2" y="102" width="42" height="14.5" rx="2" fill="#0F172A"/></g>
+</svg>
